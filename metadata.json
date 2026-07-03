@@ -1,0 +1,6 @@
+{
+  "name": "BPR Banking Model",
+  "description": "An interactive Business Process Reengineering (BPR) analysis and modeling tool for banking account opening workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
